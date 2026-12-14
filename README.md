@@ -9,7 +9,7 @@
 **UI/UX & Graphic Designer** · Final-Year B.Sc Computer Technology (2024–2027)  
 Dr. G.R. Damodaran College of Science, Coimbatore, Tamil Nadu
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saravanan-undefined-5843a9456)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saravanan-r-uiux/)
 [![PrintSarose](https://img.shields.io/badge/PrintSarose-Live_Product-16A34A?style=for-the-badge)](https://printsarose.vercel.app)
 ![Open to Work](https://img.shields.io/badge/Open_to-Internships_%26_Entry--Level_Roles-C6FF3E?style=for-the-badge&labelColor=0A0A0A)
 
